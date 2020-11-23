@@ -7,12 +7,12 @@ Una vez seco el material se recomienda el uso de pinturas de poro abierto para q
 
 Se debe procurar trabajar en parejas, ya que casi todas las actividades demandan ayuda. Por lo que el momento de calcular los obreros, se de- ben considerar números pares y no menos de seis personas. La experiencia requerida es el uso de todos los materiales mencionados y trabajo en altura. Este material es sumamente liviano por lo que no demanda gran capacidad de carga de los obreros.
 
-#Cimentación y Columnas
+# Cimentación y Columnas
 La cimentación, es de hormigón armado. De cada cimiento nacen tantas columnas como demande la estructura: Ir al 3D o Evaluación Estructural. Por lo que es necesario dejar libre una varilla de 12mm, no menor a 60cm, que es en donde se encajará a la cañas que sirven de columnas. Todas estas columnas varían en inclinación dependiendo del modelo seleccionado y para luces que superen los cinco metros se usan columnas dobles, la luz máxima está en función del largo de la caña que se pueda lograr, en nuestro estudio se usa 12m máximo, por cada cimentación una columna alcanza la cumbre así formando triángulos: "A"
 
  Las columnas perimetrales alcanzan los aleros y una de ellas forma la base de la estructura. Todas los lugares donde la caña se junta pretenden formas triángulos perfectos. Aunque en la practica se ha observado que esto no siempre es posible dada la curvatura natural del bambú.
 
-#Selección del Material y Cortes
+# Selección del Material y Cortes
 El primer paso un vez lista las piezas es la selección del material. Para esto se usan varios parámetros. El primero es asegurarse que el material tenga la madurez suficiente para esto se debe pesar el material y comprobar: 2kg por metro lineal. El espesor de las paredes de la caña, no deben ser menor a 1cm. Además el golpe con el filo de un machete debe responder con una fuerte rigidez y dureza. Se puede hacer una primera selección, dejando las que no cumplen estos requisitos para materiales complementarios: vigas temporales, andamios, etc.
 Un segundo criterio esta en función al largo, en cada caso la cantidad de material varía. El modelo más pequeño usa 12 piezas de 9 a 12 metros lineales según el modelo, pero se recomienda un 50% más del material en las columnas principales "A", para hacer una selección adecuada. Esta selección o clasificación pretende, separa las cañas de acuerdo a su medida.
 Luego se debe tomar en cuenta las cañas que estén más rectas, versus las que tiendan a ser curvas. Las cañas curvas, son las mas representativas del material, de acuerdo al diseño que se busque estas cañas pueden aportar su curvatura en lugar de ser un inconveniente, esto ya depende del maestro constructor.
