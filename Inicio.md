@@ -1,0 +1,45 @@
+# Memoria Descriptiva
+Este proyecto es la estructura base con Guadua angustifolia, en adelante caña, para una casa o área comercial. Su diseño se ha basado en piezas de cerámica encontradas en Ecuador, provincia de Manabí, pertenecientes a la cultura Tolita, que se remonta entre 350 a.C. y 350 d.C. Su cimentaciones están concebidas en hormigón armado, con varillas conectadas a la base, para encajar a la caña.
+
+# Cosecha y preparación de las cañas
+Se recomienda para la estructura, es uso de Guadua angustifolia, conocida como Caña Guadua, o Caña Brava, ya que presenta espinas. Esta especie, tiene mayor resistencia que el Bambú Gigante u otras especies, ya que tiene los nudos más cerca entre sí lo que le da mayor resistencia al material. Se recomienda que la edad de los mismos no sea menor a cuatro años y que el bambusal no tenga una edad menor a 15 años. El proceso de curado protege al material de parasitos. Para esto existen varias técnicas de curado destaca la de inmersión en piscinas con el 5 % en sales de bórax. Este proceso demanda no menos de cinco días y luego un proceso de secado, que implica que las cañas permanezcan paradas por lo menos dos días y luego un proceso de secado al sol por quince días moviendo las cañas, para que se pongan amarilla por completo. El peso promedio de un bambú maduro es de 2kg por metro lineal.
+Una vez seco el material se recomienda el uso de pinturas de poro abierto para que las cañas se mantengan nutridas y proteger al material de la lluvia y el sol.  Este tipo de pinturas, ayuda a que la pintura no se desprenda. Además existe soluciones de este tipo, que no usan disolventes y funcionan con agua, lo que implica menor impacto al medio ambiente y facilidad en la manipulación.
+
+Se debe procurar trabajar en parejas, ya que casi todas las actividades demandan ayuda. Por lo que el momento de calcular los obreros, se de- ben considerar números pares y no menos de seis personas. La experiencia requerida es el uso de todos los materiales mencionados y trabajo en altura. Este material es sumamente liviano por lo que no demanda gran capacidad de carga de los obreros.
+
+# Cimentación y Columnas
+![Detalles Cimentación](https://www.kayana.ec/wp-content/uploads/2020/11/tolita-detalles.png)
+La cimentación, es de hormigón armado. De cada cimiento nacen tantas columnas como demande la estructura: Ir al 3D o Evaluación Estructural. Por lo que es necesario dejar libre una varilla de 12mm, no menor a 60cm, que es en donde se encajará a la cañas que sirven de columnas. Todas estas columnas varían en inclinación dependiendo del modelo seleccionado y para luces que superen los cinco metros se usan columnas dobles, la luz máxima está en función del largo de la caña que se pueda lograr, en nuestro estudio se usa 12m máximo, por cada cimentación una columna alcanza la cumbre así formando triángulos: "A"
+
+ Las columnas perimetrales alcanzan los aleros y una de ellas forma la base de la estructura. Todas los lugares donde la caña se junta pretenden formas triángulos perfectos. Aunque en la practica se ha observado que esto no siempre es posible dada la curvatura natural del bambú.
+
+# Selección del Material y Cortes
+El primer paso un vez lista las piezas es la selección del material. Para esto se usan varios parámetros. El primero es asegurarse que el material tenga la madurez suficiente para esto se debe pesar el material y comprobar: 2kg por metro lineal. El espesor de las paredes de la caña, no deben ser menor a 1cm. Además el golpe con el filo de un machete debe responder con una fuerte rigidez y dureza. Se puede hacer una primera selección, dejando las que no cumplen estos requisitos para materiales complementarios: vigas temporales, andamios, etc.
+Un segundo criterio esta en función al largo, en cada caso la cantidad de material varía. El modelo más pequeño usa 12 piezas de 9 a 12 metros lineales según el modelo, pero se recomienda un 50% más del material en las columnas principales "A", para hacer una selección adecuada. Esta selección o clasificación pretende, separa las cañas de acuerdo a su medida.
+Luego se debe tomar en cuenta las cañas que estén más rectas, versus las que tiendan a ser curvas. Las cañas curvas, son las mas representativas del material, de acuerdo al diseño que se busque estas cañas pueden aportar su curvatura en lugar de ser un inconveniente, esto ya depende del maestro constructor.
+El corte de las piezas, deberá responder al tamaño que demande la estructura. La consideración más importante es que los cortes deben procurar que siempre se los haga sobre un nudo o lo más cerca de él.
+
+![Proceso Constructivo](https://www.kayana.ec/wp-content/uploads/2020/11/tolita-montaje.png)
+
+
+Para trabajar de forma fluida y optima, se recomienda preparar todas las piezas y pintarlas previamente a empezar el montaje. Esto ya que este proceso puede durar algunas semanas, de acuerdo a la experiencia y la cantidad de personas que intervengan. Por lo que el material estará expuesto directamente a la lluvia y al sol, lo que podría ocasionar daños a las cañas. También, no tener todas la piezas listas, podría retrasar de mala forma las actividades.
+
+Se recomienda el uso de andamios para soportar las primeras estructuras que se arman. También se pueden construir andamios con las cañas que estén en mal estado. Para iniciar los trabajos se arman los tres triángulos principales de la estructura, siempre en el piso, para luego levantarlas. Las cantidad de "A" dependen de la modulación y se refuerzan con bambús atravesados para formar varios triángulos, así evitamos que se deforme la estructura necesaria. Estas uniones se las realiza con cabos, a manera de torniquete, o nudos que se ahorcan entre las uniones atravesadas de los bambús. 
+
+Se puede empezar con cualquiera de los extremos de las "A" de la estructura. Se arma el andamio calculando la inclinación final de la primer "A", se amarra dos cabos en el extremo superior de esta estructura, para soportar a ambos lados, y con la ayuda de poleas se la eleva, con la precaución de no solo elevar, sino también sostener la estructura.  De la misma forma se precede con el centro y luego el otro extremo. Los extremos se apoyan el los andamios y la "A" central se soporta por cabos tesados en las otras dos estructuras. 
+
+Luego se procede con los triángulos que complementan las "A" ya montadas. Todas estás piezas, arman el alero de la cubierta. Todas estas columnas luego serán rellenadas de mortero para conseguir la rigidez final de la estructura. Esto se habla más en detalle en Detalles de las uniones.
+
+Una vez armada la estructura base de las columnas se procede al armado al anclaje de las vigas compuestas transversales. El peso de estas vigas es considerable y son la que previamente se ensamblaron. Se recomienda el uso de poleas, no menos de cuatro obreros por viga, para que se pueda luego anclar provisionalmente con cabos y o cintas de marre. Ya que la unión se desea debe atravesar dos vigas y la columna. Para esta unión se usará varilla corrugada, y luego todas estas uniones con varillas, se deben rellenar de mortero. 
+
+Las vigas longitudinales, se posan sobre las vigas transversales y a lo largo de toda la estructura, abrazando los tres columnas que llegan a la cumbre de la estructura, y en los extremos las columnas que forman el alero. Una a una se traslapan, de tal forma que las uniones va a encontrase en diferentes lugares de la estructura. Para sujetar estas vigas, se usa varilla roscada, con arandela y tuerca. El criterio de este tipo de unión, es considerar si la estructura necesita presión. 
+
+Armada la estructura base, se van complementando desde la cimentación, el restante de columnas que llegan al entre piso de la estructura. Al abrazar las vigas las columnas, van formándose los lugares indicados para enganchar las restantes columnas. Es importante notar que las medidas de la estructura tiende a no ser exactas, dadas la curvatura del material, y la convergencia. 
+
+# Detalles de uniones
+
+Las uniones estructurales se las realiza con varilla corrugada de 12mm procurando que estén cerca de los nudos y con la precaución que luego se debe abrir una de las paredes de la caña, para rellenan los nudos con mortero. La perforación se recomienda hacerla con una broca de 11mm, de tal forma que la varilla entre a presión. 
+
+![Proceso Constructivo](https://www.kayana.ec/wp-content/uploads/2020/11/tolita-detalles.png)
+
+Otra unión utilizada en esta estructura es la que utiliza clavos de bambú. Estos se obtiene de un proceso, a través del cual, sobre la latillas del bambú gigante se obtienen clavos de bambú de diferentes espesores, para nuestro caso se usaron de 12mm. Este tipo de uniones, permite una mayor resistencia, ya que en el caso de esfuerzos, la varilla roscada puede romperse, mientras que este material es flexible. El criterio es fijar un elemento a otro, para esto se coloca el clavo en forma diagonal, en oposición al siguiente clavo. Para esta práctica se recomienda por lo menos el uso de cinco clavos sobre la estructura. 
